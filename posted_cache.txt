@@ -642,3 +642,4 @@ route39-:10007471
 festival-plaza:10067880
 minorisha:10010319
 arco-baleno:10000750
+basicbag:10000317
