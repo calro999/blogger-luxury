@@ -649,3 +649,4 @@ yinai:10000457
 precious-place:10006412
 f423238-hasami:10001212
 kishi-gum:10032468
+hakuaiya:10002945
