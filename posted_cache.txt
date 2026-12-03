@@ -656,3 +656,4 @@ precious-place:10007954
 petech:10017856
 gosunwood:10006264
 festival-plaza:10068418
+koiwasyouten250810:10004475
