@@ -651,3 +651,4 @@ f423238-hasami:10001212
 kishi-gum:10032468
 hakuaiya:10002945
 wasshoi-mura:10023481
+basicbag:10000315
