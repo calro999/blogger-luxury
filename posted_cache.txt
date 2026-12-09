@@ -705,3 +705,4 @@ futaba-corp:10007309
 mtgec-beauty:10001958
 14promo:10028108
 warehouse1o1:10000165
+gikstore:10001029
