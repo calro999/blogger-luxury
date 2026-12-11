@@ -728,3 +728,4 @@ auc-my-mama:10035102
 seiki-shop:10000170
 nexstaonlinestore:10000056
 fysm-color:10000469
+basicbag:10000202
