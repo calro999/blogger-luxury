@@ -725,3 +725,4 @@ tomofac:10000332
 kishi-gum:10032789
 auc-my-mama:10034788
 auc-my-mama:10035102
+seiki-shop:10000170
