@@ -745,3 +745,4 @@ k2-shop:10003216
 mitsuyoshi:10075782
 tu-hacci:10005463
 bubushop:10004183
+aimevintage:10001854
