@@ -749,3 +749,4 @@ aimevintage:10001854
 gokumin:10000004
 bshop03:10046304
 webby:10196058
+basicbag:10000475
