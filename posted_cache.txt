@@ -771,3 +771,4 @@ goodeal:10024779
 laifukushop-2023:10045768
 warehouse1o1:10000657
 tomofac:10000258
+tomofac:10000315
