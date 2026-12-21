@@ -816,3 +816,4 @@ goods-beauty:10012592
 k2-shop:10023491
 nassia:10000327
 the-ciel:10020519
+gossipstar:10012470
