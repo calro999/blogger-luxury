@@ -829,3 +829,4 @@ gosunwood:10008318
 machida:10543827
 futaba-corp:10007300
 wisdomspirit:10000047
+yamaseifashion:10023016
