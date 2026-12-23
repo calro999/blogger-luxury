@@ -833,3 +833,4 @@ yamaseifashion:10023016
 e-shop55:10012784
 horiku:10333650
 sugupochi:10025940
+sloth-l:10001578
