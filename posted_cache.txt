@@ -852,3 +852,4 @@ wasshoi-mura:10024707
 pyonpyonshop:10005310
 festival-plus:10073315
 yinai:10000464
+festival-plaza:10067673
