@@ -880,3 +880,4 @@ warehouse1o1:10000237
 festival-plaza:10068750
 hayashop:10151649
 clown-b:10001636
+esk168:10023760
