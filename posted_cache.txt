@@ -888,3 +888,4 @@ rosetta-k-tokyo:10000462
 robai13:10075619
 epln:10017452
 yasuuriou-happylife:10023397
+k2-shop:10023527
