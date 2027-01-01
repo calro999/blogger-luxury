@@ -926,3 +926,4 @@ seatosnowfactory:10026614
 epln:10017637
 hikari-onlineshop:10014908
 kishi-gum:10032581
+yuzurand:10001104
