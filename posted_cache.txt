@@ -922,3 +922,4 @@ kiroran:10000144
 wastore-7:10011389
 sp-store:10012497
 pyonpyonshop:10005311
+seatosnowfactory:10026614
