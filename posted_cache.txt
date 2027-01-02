@@ -937,3 +937,4 @@ rizelife-hacks:10013298
 lrstyle-shop:10033286
 cinemacollection:10612291
 kishi-gum:10032579
+wakashojishop:10000580
