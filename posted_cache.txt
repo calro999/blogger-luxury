@@ -929,3 +929,4 @@ kishi-gum:10032581
 yuzurand:10001104
 lowtex:10377213
 colawinwin:10000771
+wastore-7:10008542
